@@ -7,7 +7,7 @@
  "unit": "% y/y",
  "frequency": "annual",
  "source": "IBGE (SIDRA 6784/9814)",
- "last_updated": "2026-11-23T23:50:47Z",
+ "last_updated": "2026-12-01T01:57:16Z",
  "latest": {
   "date": "2024-01-01",
   "value": 3.0,

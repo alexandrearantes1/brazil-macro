@@ -7,12 +7,12 @@
  "unit": "% GDP",
  "frequency": "monthly",
  "source": "Banco Central do Brasil (SGS 13762)",
- "last_updated": "2026-11-23T23:50:47Z",
+ "last_updated": "2026-12-01T01:57:16Z",
  "latest": {
-  "date": "2026-09-01",
-  "value": 82.95,
-  "change": 0.01999999999999602,
-  "yoy": 6.564748201438841
+  "date": "2026-10-01",
+  "value": 83.7,
+  "change": 0.75,
+  "yoy": 6.910205645676326
  },
  "series": [
   {
@@ -966,6 +966,10 @@
   {
    "date": "2026-09-01",
    "value": 82.95
+  },
+  {
+   "date": "2026-10-01",
+   "value": 83.7
   }
  ]
 }

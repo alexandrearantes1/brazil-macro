@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-11-23T23:50:47Z",
+ "last_updated": "2026-12-01T01:57:16Z",
  "indicators": [
   {
    "id": "selic",
@@ -10,7 +10,7 @@
    "unit": "% p.a.",
    "frequency": "irregular",
    "latest": {
-    "date": "2026-11-23",
+    "date": "2026-12-01",
     "value": 13.75
    }
   },
@@ -36,8 +36,8 @@
    "unit": "USD million",
    "frequency": "daily",
    "latest": {
-    "date": "2026-11-19",
-    "value": 363058.0
+    "date": "2026-11-27",
+    "value": 362303.0
    }
   },
   {
@@ -101,8 +101,8 @@
    "unit": "% GDP (12m)",
    "frequency": "monthly",
    "latest": {
-    "date": "2026-09-01",
-    "value": 0.52
+    "date": "2026-10-01",
+    "value": 0.4
    }
   },
   {
@@ -114,8 +114,8 @@
    "unit": "% GDP",
    "frequency": "monthly",
    "latest": {
-    "date": "2026-09-01",
-    "value": 82.95
+    "date": "2026-10-01",
+    "value": 83.7
    }
   }
  ]

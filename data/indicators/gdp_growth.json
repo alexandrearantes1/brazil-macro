@@ -7,7 +7,7 @@
  "unit": "% q/q",
  "frequency": "quarterly",
  "source": "IBGE (SIDRA 5932/6564)",
- "last_updated": "2026-11-23T23:50:47Z",
+ "last_updated": "2026-12-01T01:57:16Z",
  "latest": {
   "date": "2026-04-01",
   "value": 0.5,

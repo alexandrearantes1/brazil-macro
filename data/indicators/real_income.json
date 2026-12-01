@@ -7,7 +7,7 @@
  "unit": "BRL/month (real)",
  "frequency": "quarterly",
  "source": "IBGE (SIDRA 5436/5933)",
- "last_updated": "2026-11-23T23:50:47Z",
+ "last_updated": "2026-12-01T01:57:16Z",
  "latest": {
   "date": "2026-07-01",
   "value": 3790.0,
