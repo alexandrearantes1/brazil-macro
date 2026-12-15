@@ -7,12 +7,12 @@
  "unit": "% m/m",
  "frequency": "monthly",
  "source": "Banco Central do Brasil (SGS 433)",
- "last_updated": "2026-12-08T01:57:05Z",
+ "last_updated": "2026-12-15T10:03:51Z",
  "latest": {
-  "date": "2026-10-01",
-  "value": 0.14,
-  "change": -0.6799999999999999,
-  "yoy": 55.55555555555558
+  "date": "2026-11-01",
+  "value": 0.36,
+  "change": 0.21999999999999997,
+  "yoy": 100.0
  },
  "series": [
   {
@@ -1782,6 +1782,10 @@
   {
    "date": "2026-10-01",
    "value": 0.14
+  },
+  {
+   "date": "2026-11-01",
+   "value": 0.36
   }
  ]
 }
