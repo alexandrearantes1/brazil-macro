@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-15T10:03:51Z",
+ "last_updated": "2026-12-21T21:02:41Z",
  "indicators": [
   {
    "id": "selic",
@@ -10,7 +10,7 @@
    "unit": "% p.a.",
    "frequency": "irregular",
    "latest": {
-    "date": "2026-12-15",
+    "date": "2026-12-21",
     "value": 13.75
    }
   },
@@ -36,8 +36,8 @@
    "unit": "USD million",
    "frequency": "daily",
    "latest": {
-    "date": "2026-12-11",
-    "value": 357161.0
+    "date": "2026-12-18",
+    "value": 355960.0
    }
   },
   {
